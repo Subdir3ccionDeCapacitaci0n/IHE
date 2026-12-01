@@ -27,19 +27,19 @@
       marcoLuces: true
     },
     muertos: {
-      formas: ["🌼", "✿", "●"],
+      formas: ["🍁", "🎃", "💀"],
       colores: ["#f97316", "#e6d194", "#a57f2c", "#a855f7"],
       cantidad: 30,
       velocidad: 1.1
     },
     independencia: {
-      formas: ["▬", "■", "•"],
+      formas: ["🇲🇽", "🎉", "•"],
       colores: ["#1e5b4f", "#ffffff", "#9b2247", "#e6d194"],
       cantidad: 36,
       velocidad: 1.35
     },
     "san-valentin": {
-      formas: ["❤", "♥", "•"],
+      formas: ["❤️", "💕", "•"],
       colores: ["#9b2247", "#fb7185", "#e6d194"],
       cantidad: 28,
       velocidad: 1.0
